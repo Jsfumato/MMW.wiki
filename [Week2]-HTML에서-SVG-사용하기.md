@@ -51,6 +51,28 @@ The following commands are available for path data:
 * A = elliptical Arc
 * Z = closepath
 
+여기까지 도형에 관한 내용
+============================================
+
+##SVG Filters
+http://www.w3schools.com/svg/svg_filters_intro.asp
+
+##SVG Blur Effects
+http://www.w3schools.com/svg/svg_fegaussianblur.asp
+
+##SVG Drop Shadows
+http://www.w3schools.com/svg/svg_feoffset.asp
+
+##SVG Gradients - Linear
+http://www.w3schools.com/svg/svg_grad_linear.asp
+
+##SVG Gradients - Radial
+http://www.w3schools.com/svg/svg_grad_radial.asp
+
+##SVG Elements 정리
+http://www.w3schools.com/svg/svg_reference.asp
+
+
 http://www.w3schools.com/svg/default.asp
 https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial
 https://developer.mozilla.org/ko/docs/SVG_In_HTML_Introduction
