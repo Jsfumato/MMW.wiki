@@ -1,5 +1,5 @@
-#SVG 와 canvas
-Scalable Vector Graphics 의 약자로 XML 을 기반으로 한 Drawing 표준    
+##Canvas & SVG 비교
+SVG는 Scalable Vector Graphics 의 약자로 XML 을 기반으로 한 Drawing 표준    
 SVG는 Canvas 와는 다르게 Pixel 단위의 이미지밖에 표현할 수 없는 Web Page 에서 HTML 5 페이지 상에 선, 곡선, Path, 도형 등을 interactive 한 animation 이나 Vector graphic 을 SVG를 이용하여 표현가능
 
 |	        | Canvas	                      | SVG                                                |
