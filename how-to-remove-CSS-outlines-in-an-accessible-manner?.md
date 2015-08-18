@@ -7,12 +7,12 @@ outline을 없애기 위해 CSS에서 focus {outline:none}을 사용하는 것�
 
 Example code:
 
-`<!DOCTYPE HTML>`    
-`<html>`    
-`<head>`    
-`<style id="poot"></style>`    
-`</head>`    
-`<body onmousedown="document.getElementById('poot').innerHTML='a{outline:none}'; "onkeydown="document.getElementById('poot').innerHTML=''">`    
-`<a href="#">test link</a>`    
-`</body>`    
-`</html>`    
+``<!DOCTYPE HTML>`    `
+``<html>`    `
+``<head>`    `
+``<style id="poot"></style>`    `
+``</head>`    `
+``<body onmousedown="document.getElementById('poot').innerHTML='a{outline:none}'; "onkeydown="document.getElementById('poot').innerHTML=''">`    `
+``<a href="#">test link</a>`    `
+``</body>`    `
+``</html>`  `  
