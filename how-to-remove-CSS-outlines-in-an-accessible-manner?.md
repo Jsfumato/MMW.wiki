@@ -12,8 +12,7 @@ Example code:
 `<head>`    
 `<style id="poot"></style>`    
 `</head>`    
-`<body onmousedown="document.getElementById('poot').innerHTML='a{outline:none}';"`    
-`onkeydown="document.getElementById('poot').innerHTML=''">`    
+`<body onmousedown="document.getElementById('poot').innerHTML='a{outline:none}'; "onkeydown="document.getElementById('poot').innerHTML=''">`    
 `<a href="#">test link</a>`    
 `</body>`    
 `</html>`    
