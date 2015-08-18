@@ -2,6 +2,7 @@
 SVG는 Scalable Vector Graphics 의 약자로 XML 을 기반으로 한 Drawing 표준    
 SVG는 Canvas 와는 다르게 Pixel 단위의 이미지밖에 표현할 수 없는 Web Page 에서 HTML 5 페이지 상에 선, 곡선, Path, 도형 등을 interactive 한 animation 이나 Vector graphic 을 SVG를 이용하여 표현가능
 
+### 비교 표
 |	        | Canvas	                      | SVG                                                |
 |---------------|-------------------------------------|----------------------------------------------------|
 |이미지 처리방식   | Bitmap	                      | Vector                                             |
@@ -14,7 +15,8 @@ SVG는 Canvas 와는 다르게 Pixel 단위의 이미지밖에 표현할 수 없
 |적합한 서비스	| Graph 구현, Game	              | Graph 구현, 매우 세밀한 해상도를 지원하는 UI 및 Application|
 |부적합          | Standalone Application UI           | Game                                                |
 
-
+### Canvas 와 SVG 의 렌더링 속도 비교
+![](http://cfile9.uf.tistory.com/image/222A74425590EF2528B7A5)
 
 ##SVG 가 표현할 수 있는 효과
 * 기본 도형(예: 원, 다각형)
