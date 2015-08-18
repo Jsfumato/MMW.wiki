@@ -52,7 +52,6 @@ The following commands are available for path data:
 * Z = closepath
 
 여기까지 도형에 관한 내용
-============================================
 
 ##SVG Filters
 http://www.w3schools.com/svg/svg_filters_intro.asp
@@ -72,8 +71,8 @@ http://www.w3schools.com/svg/svg_grad_radial.asp
 ##SVG Elements 정리
 http://www.w3schools.com/svg/svg_reference.asp
 
-
-http://www.w3schools.com/svg/default.asp
-https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial
-https://developer.mozilla.org/ko/docs/SVG_In_HTML_Introduction
-http://www.i-programmer.info/programming/graphics-and-imaging/2063-getting-started-with-svg-html5.html
+##참고
+* http://www.w3schools.com/svg/default.asp
+* https://developer.mozilla.org/en-US/docs/Web/SVG/Tutorial
+* https://developer.mozilla.org/ko/docs/SVG_In_HTML_Introduction
+* http://www.i-programmer.info/programming/graphics-and-imaging/2063-getting-started-with-svg-html5.html
